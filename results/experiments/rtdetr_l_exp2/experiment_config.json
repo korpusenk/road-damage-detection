@@ -1,0 +1,16 @@
+{
+  "name": "rtdetr_l_exp2",
+  "model_type": "yolo",
+  "weights": "rtdetr-l.pt",
+  "epochs": 30,
+  "batch": 2,
+  "imgsz": 512,
+  "lr0": 1e-05,
+  "optimizer": "AdamW",
+  "seed": 42,
+  "patience": 15,
+  "augment": true,
+  "description": "Вариант: lr=0.00001, batch=2, imgsz=512",
+  "started_at": "2026-06-08T23:37:07.959096",
+  "device": "0"
+}

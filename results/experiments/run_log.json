@@ -1,0 +1,202 @@
+[
+  {
+    "name": "yolo26s_exp1",
+    "started": "2026-06-08T18:03:17.521739",
+    "finished": "2026-06-08T18:28:13.579565",
+    "returncode": 0,
+    "config": {
+      "name": "yolo26s_exp1",
+      "model_type": "yolo",
+      "weights": "yolo26s.pt",
+      "epochs": 30,
+      "batch": 16,
+      "imgsz": 640,
+      "lr0": 0.01,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Базовый: lr=0.01, batch=16, imgsz=640"
+    }
+  },
+  {
+    "name": "yolo26s_exp2",
+    "started": "2026-06-08T18:28:13.580613",
+    "finished": "2026-06-08T18:49:10.190979",
+    "returncode": 0,
+    "config": {
+      "name": "yolo26s_exp2",
+      "model_type": "yolo",
+      "weights": "yolo26s.pt",
+      "epochs": 30,
+      "batch": 8,
+      "imgsz": 512,
+      "lr0": 0.001,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Вариант: lr=0.001, batch=8, imgsz=512"
+    }
+  },
+  {
+    "name": "yolo26m_exp1",
+    "started": "2026-06-08T18:49:10.191518",
+    "finished": "2026-06-08T19:37:36.091309",
+    "returncode": 0,
+    "config": {
+      "name": "yolo26m_exp1",
+      "model_type": "yolo",
+      "weights": "yolo26m.pt",
+      "epochs": 30,
+      "batch": 8,
+      "imgsz": 640,
+      "lr0": 0.01,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Базовый: lr=0.01, batch=8, imgsz=640"
+    }
+  },
+  {
+    "name": "yolo26m_exp2",
+    "started": "2026-06-08T19:37:36.093914",
+    "finished": "2026-06-08T20:21:31.053200",
+    "returncode": 0,
+    "config": {
+      "name": "yolo26m_exp2",
+      "model_type": "yolo",
+      "weights": "yolo26m.pt",
+      "epochs": 30,
+      "batch": 4,
+      "imgsz": 512,
+      "lr0": 0.001,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Вариант: lr=0.001, batch=4, imgsz=512"
+    }
+  },
+  {
+    "name": "yolov10m_exp1",
+    "started": "2026-06-08T20:21:31.055286",
+    "finished": "2026-06-08T21:07:58.146334",
+    "returncode": 0,
+    "config": {
+      "name": "yolov10m_exp1",
+      "model_type": "yolo",
+      "weights": "yolov10m.pt",
+      "epochs": 30,
+      "batch": 8,
+      "imgsz": 640,
+      "lr0": 0.01,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Базовый: lr=0.01, batch=8, imgsz=640"
+    }
+  },
+  {
+    "name": "yolov10m_exp2",
+    "started": "2026-06-08T21:07:58.149337",
+    "finished": "2026-06-08T21:50:18.382066",
+    "returncode": 0,
+    "config": {
+      "name": "yolov10m_exp2",
+      "model_type": "yolo",
+      "weights": "yolov10m.pt",
+      "epochs": 30,
+      "batch": 4,
+      "imgsz": 512,
+      "lr0": 0.001,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Вариант: lr=0.001, batch=4, imgsz=512"
+    }
+  },
+  {
+    "name": "rtdetr_l_exp1",
+    "started": "2026-06-08T21:50:18.383066",
+    "finished": "2026-06-08T23:37:04.122801",
+    "returncode": 0,
+    "config": {
+      "name": "rtdetr_l_exp1",
+      "model_type": "yolo",
+      "weights": "rtdetr-l.pt",
+      "epochs": 30,
+      "batch": 4,
+      "imgsz": 640,
+      "lr0": 0.0001,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Базовый: lr=0.0001, batch=4, imgsz=640"
+    }
+  },
+  {
+    "name": "rtdetr_l_exp2",
+    "started": "2026-06-08T23:37:04.124842",
+    "finished": "2026-06-09T01:54:34.017009",
+    "returncode": 0,
+    "config": {
+      "name": "rtdetr_l_exp2",
+      "model_type": "yolo",
+      "weights": "rtdetr-l.pt",
+      "epochs": 30,
+      "batch": 2,
+      "imgsz": 512,
+      "lr0": 1e-05,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Вариант: lr=0.00001, batch=2, imgsz=512"
+    }
+  },
+  {
+    "name": "faster_rcnn_exp1",
+    "started": "2026-06-09T01:54:34.019263",
+    "finished": "2026-06-09T01:54:38.002455",
+    "returncode": 1,
+    "config": {
+      "name": "faster_rcnn_exp1",
+      "model_type": "faster_rcnn",
+      "weights": "fasterrcnn_resnet50_fpn_v2",
+      "epochs": 20,
+      "batch": 4,
+      "imgsz": 640,
+      "lr0": 0.005,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Базовый: lr=0.005, batch=4, ResNet50-FPN"
+    }
+  },
+  {
+    "name": "faster_rcnn_exp2",
+    "started": "2026-06-09T01:54:38.019452",
+    "finished": "2026-06-09T01:54:40.953859",
+    "returncode": 1,
+    "config": {
+      "name": "faster_rcnn_exp2",
+      "model_type": "faster_rcnn",
+      "weights": "fasterrcnn_resnet50_fpn_v2",
+      "epochs": 20,
+      "batch": 2,
+      "imgsz": 512,
+      "lr0": 0.001,
+      "optimizer": "AdamW",
+      "seed": 42,
+      "patience": 15,
+      "augment": true,
+      "description": "Вариант: lr=0.001, batch=2, imgsz=512"
+    }
+  }
+]

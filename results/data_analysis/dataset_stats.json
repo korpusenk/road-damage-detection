@@ -1,0 +1,41 @@
+{
+  "config": {
+    "path": "datasets",
+    "train": "train/images",
+    "val": "valid/images",
+    "nc": 3,
+    "names": {
+      "0": "crack",
+      "1": "pothole",
+      "2": "manhole"
+    }
+  },
+  "splits": {
+    "train": {
+      "num_images": 1722,
+      "class_counts": {
+        "2": 815,
+        "0": 1112,
+        "1": 2155
+      },
+      "avg_boxes_per_image": 2.370499419279907,
+      "bbox_width_mean": 0.11738923101420873,
+      "bbox_height_mean": 0.10142699657030868,
+      "image_width_mean": 640.0,
+      "image_height_mean": 360.0
+    },
+    "valid": {
+      "num_images": 287,
+      "class_counts": {
+        "0": 149,
+        "1": 364,
+        "2": 142
+      },
+      "avg_boxes_per_image": 2.2822299651567945,
+      "bbox_width_mean": 0.17595421679389311,
+      "bbox_height_mean": 0.1295080534351145,
+      "image_width_mean": 640.0,
+      "image_height_mean": 360.0
+    }
+  }
+}

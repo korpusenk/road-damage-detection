@@ -1,0 +1,16 @@
+{
+  "name": "faster_rcnn_exp2",
+  "model_type": "faster_rcnn",
+  "weights": "fasterrcnn_resnet50_fpn_v2",
+  "epochs": 20,
+  "batch": 2,
+  "imgsz": 512,
+  "lr0": 0.001,
+  "optimizer": "AdamW",
+  "seed": 42,
+  "patience": 15,
+  "augment": true,
+  "description": "Вариант: lr=0.001, batch=2, imgsz=512",
+  "started_at": "2026-06-09T04:50:02.856745",
+  "device": "cuda:0"
+}

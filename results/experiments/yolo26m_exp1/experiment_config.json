@@ -1,0 +1,16 @@
+{
+  "name": "yolo26m_exp1",
+  "model_type": "yolo",
+  "weights": "yolo26m.pt",
+  "epochs": 30,
+  "batch": 8,
+  "imgsz": 640,
+  "lr0": 0.01,
+  "optimizer": "AdamW",
+  "seed": 42,
+  "patience": 15,
+  "augment": true,
+  "description": "Базовый: lr=0.01, batch=8, imgsz=640",
+  "started_at": "2026-06-08T18:49:14.394456",
+  "device": "0"
+}
