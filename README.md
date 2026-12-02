@@ -1,3 +1,5 @@
+![ROAD DAMAGE DETECTION](docs/hero.svg)
+
 # Road Damage Detection
 
 Computer vision project for detecting road-surface defects in images and video.
