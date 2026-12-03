@@ -1,40 +1,50 @@
-![ROAD DAMAGE DETECTION](docs/hero.svg)
+![Обложка проекта по анализу дорожного покрытия](docs/hero.svg)
 
-# Road Damage Detection
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Computer Vision" src="https://img.shields.io/badge/Computer_Vision-Detection-F59E0B?style=for-the-badge">
+  <img alt="YOLO" src="https://img.shields.io/badge/YOLO-Experiments-111827?style=for-the-badge">
+</p>
 
-Computer vision project for detecting road-surface defects in images and video.
+<p align="center">Экспериментальный проект компьютерного зрения для обнаружения дефектов дорожного покрытия на изображениях и видео.</p>
 
-## Detected classes
+## О проекте
 
-- Crack
-- Pothole
-- Manhole
+Проект объединяет подготовку данных, обучение и сравнение моделей, а также запуск инференса на пользовательских источниках.
 
-## Models
+## Обнаруживаемые классы
 
-The repository contains experiments with YOLO, RT-DETR and Faster R-CNN ResNet50-FPN.
+- **Crack** — трещины;
+- **Pothole** — выбоины;
+- **Manhole** — люки.
 
-## Dataset
+## Модели
 
-The project uses the Road Damage Dataset from Kaggle.
+В экспериментах рассматриваются:
 
-## Installation
+- YOLO;
+- RT-DETR;
+- Faster R-CNN ResNet50-FPN.
 
-Python 3.10+ is recommended. Install dependencies with:
+Результаты сравнения и сводные материалы находятся в каталоге `results/`.
+
+## Установка
+
+Рекомендуется Python 3.10 или новее.
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-## Inference
+## Запуск
 
-Run inference on the default demo source:
+Инференс на источнике, заданном конфигурацией по умолчанию:
 
 ```bash
 python main.py
 ```
 
-Select a model or input source:
+Выбор модели и источника:
 
 ```bash
 python main.py --model yolo26s
@@ -42,19 +52,26 @@ python main.py --source path/to/video.mp4
 python main.py --source 0
 ```
 
-## Evaluation
+## Структура проекта
 
-The repository contains comparison results for the evaluated models. See the project reports for metrics and experiment details.
+| Каталог или файл | Назначение |
+|---|---|
+| `main.py` | Запуск инференса |
+| `configs/` | Настройки инференса |
+| `data/` | Анализ и подготовка данных |
+| `models/` | Обёртки и конфигурации моделей |
+| `training/` | Сценарии обучения и экспериментов |
+| `evaluation/` | Расчёт и визуализация метрик |
+| `results/` | Сводки, графики и результаты экспериментов |
+| `test/` | Тестовые и демонстрационные материалы |
+| `requirements.txt` | Зависимости Python |
 
-## Repository structure
+## Данные и воспроизводимость
 
-- `configs/` — inference configuration
-- `training/` — training scripts
-- `evaluation/` — evaluation utilities
-- `models/` — model-related files
-- `results/` — experiment outputs
-- `test/` — test and demo assets
+Проект использует Road Damage Dataset из Kaggle. Датасет и обученные веса не включены в репозиторий: подготовьте их локально в соответствии с конфигурацией проекта.
 
-## Limitations
+Для корректного сравнения используйте одинаковые входные данные и параметры оценки. Не интерпретируйте результаты разных запусков как сопоставимые, если различаются выборки или настройки.
 
-Datasets and trained weights are handled locally and are not included in the repository.
+## Ограничения
+
+Качество обнаружения зависит от условий съёмки, разрешения, освещения, разметки и используемых весов. Результаты экспериментов не являются гарантией качества на произвольных дорожных сценах.
