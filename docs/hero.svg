@@ -11,7 +11,7 @@
 <path d="M0 430C330 350 470 500 780 405S1260 330 1600 390" fill="none" stroke="#FBBF24" stroke-opacity=".17" stroke-width="2"/>
 <path d="M0 452C330 372 470 522 780 427S1260 352 1600 412" fill="none" stroke="#FBBF24" stroke-opacity=".08" stroke-width="2"/>
 <rect x="96" y="98" width="9" height="286" rx="4.5" fill="#FBBF24"/>
-<text x="140" y="132" fill="#FBBF24" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="4">ROAD DAMAGE DETECTION  /  COMPUTER VISION</text>
+<text x="140" y="132" fill="#FBBF24" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="4">АНАЛИЗ ДОРОЖНОГО ПОКРЫТИЯ  /  КОМПЬЮТЕРНОЕ ЗРЕНИЕ</text>
 <text x="140" y="225" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="1">АНАЛИЗ ДОРОЖНОГО ПОКРЫТИЯ</text>
 <text x="144" y="282" fill="#C5D0E1" font-family="Arial, Helvetica, sans-serif" font-size="25">Компьютерное зрение для поиска трещин, выбоин и других дефектов</text>
 <rect x="140" y="332" width="390" height="52" rx="26" fill="#FBBF24" fill-opacity=".10" stroke="#FBBF24" stroke-opacity=".36"/>
