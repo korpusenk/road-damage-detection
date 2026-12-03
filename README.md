@@ -1,30 +1,34 @@
 <p align="center">
-  <img src="docs/hero.svg" alt="Обнаружение дефектов дорог" width="100%">
+  <img src="docs/hero.svg" alt="Road Damage Detection — computer vision and object detection" width="100%">
 </p>
 
-<h1 align="center">Road Damage Detection</h1>
-<p align="center">Экспериментальный проект компьютерного зрения для обнаружения дефектов дорожного покрытия на изображениях и видео.</p>
-<p align="center"><sub>Python · YOLO · RT-DETR · Faster R-CNN ResNet50-FPN</sub></p>
+<p align="center">
+  <strong>Экспериментальный проект компьютерного зрения для обнаружения дефектов дорожного покрытия на изображениях и видео.</strong>
+</p>
+
+<p align="center">Python · YOLO · RT-DETR · Faster R-CNN</p>
 
 ---
 
-## О проекте
+## Обзор
 
 Проект объединяет подготовку данных, обучение и сравнение моделей, а также запуск инференса на пользовательских источниках.
 
-## Обнаруживаемые классы
+### Обнаруживаемые классы
 
-- **Crack** — трещины;
-- **Pothole** — выбоины;
-- **Manhole** — люки.
+| Класс | Описание |
+|---|---|
+| Crack | Трещины |
+| Pothole | Выбоины |
+| Manhole | Люки |
 
-## Модели
+### Модели
 
 В экспериментах рассматриваются YOLO, RT-DETR и Faster R-CNN ResNet50-FPN. Результаты сравнения и сводные материалы находятся в каталоге `results/`.
 
-## Установка и запуск
+## Запуск
 
-Рекомендуется Python 3.10 или новее.
+Требуется Python 3.10 или новее.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -41,7 +45,7 @@ python main.py --source 0
 
 ## Структура
 
-| Каталог или файл | Назначение |
+| Путь | Назначение |
 |---|---|
 | `main.py` | Запуск инференса |
 | `configs/` | Настройки инференса |
