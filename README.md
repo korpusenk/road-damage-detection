@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/hero.svg" alt="Road Damage Detection" width="100%">
+  <img src="docs/hero.svg" alt="Обнаружение дефектов дорог" width="100%">
 </p>
 
 <h1 align="center">Road Damage Detection</h1>
