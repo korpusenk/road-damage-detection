@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
-  <title id="title">Road Damage Detection</title><desc id="desc">Computer vision system represented by a geometric detection frame</desc>
+  <title id="title">Обнаружение дефектов дорог</title><desc id="desc">Минималистичная геометрическая обложка проекта Обнаружение дефектов дорог</desc>
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111214"/><stop offset="1" stop-color="#292c30"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
-  <rect width="1600" height="420" fill="#e8e8e6"/><path d="M0 0H1030L810 420H0Z" fill="url(#bg)"/><path d="M0 0H1030L810 420H0Z" fill="url(#grid)"/>
-  <g font-family="Inter,Arial,sans-serif" fill="#f7f7f6"><text x="92" y="96" font-size="18" letter-spacing="4" opacity=".65">COMPUTER VISION / OBJECT DETECTION</text><text x="88" y="220" font-size="62" font-weight="700">Road Damage</text><text x="88" y="292" font-size="62" font-weight="700">Detection</text><text x="92" y="356" font-size="21" opacity=".72">YOLO  /  RT-DETR  /  Faster R-CNN</text></g>
-  <path d="M1030 0H1600V420H810Z" fill="#dededc"/><path d="M1220 0H1600V420H1010Z" fill="#c6c7c5"/>
-  <g fill="none" stroke="#202225" stroke-width="3"><rect x="1100" y="68" width="390" height="284"/><path d="M1100 124h92M1100 68v56M1490 296v56h-92M1490 68h-92v56"/><path d="M1160 276l68-72 42 28 58-92 82 44" stroke-width="7"/><circle cx="1228" cy="204" r="11" fill="#202225"/><circle cx="1328" cy="232" r="11" fill="#202225"/><circle cx="1386" cy="140" r="11" fill="#202225"/></g>
-  <path d="M1030 0L810 420" stroke="#fff" stroke-width="2" opacity=".45"/>
-</svg>
+  <rect width="1600" height="420" fill="#e9e9e7"/><path d="M0 0H1030L810 420H0Z" fill="url(#bg)"/><path d="M0 0H1030L810 420H0Z" fill="url(#grid)"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#f7f7f6"><text x="92" y="96" font-size="18" letter-spacing="4" opacity=".65">КОМПЬЮТЕРНОЕ ЗРЕНИЕ / ПОИСК ДЕФЕКТОВ</text><text x="88" y="220" font-size="70" font-weight="700">Обнаружение</text><text x="88" y="294" font-size="70" font-weight="700">дефектов дорог</text><text x="92" y="356" font-size="20" opacity=".7">Python  /  YOLO  /  RT-DETR  /  Faster R-CNN</text></g>
+  <path d="M1030 0H1600V420H810Z" fill="#dededc"/><path d="M1250 0H1600V420H1030Z" fill="#c6c7c5"/>
+  <g fill="none" stroke="#202225" stroke-width="3"><circle cx="1320" cy="210" r="126"/><circle cx="1320" cy="210" r="82"/><path d="M1194 210h252M1320 84v252M1230 120l180 180M1410 120l-180 180"/><rect x="1130" y="64" width="380" height="292"/></g>
+ </svg>
